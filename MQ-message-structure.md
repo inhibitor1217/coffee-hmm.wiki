@@ -11,7 +11,7 @@
   actorId: string
 }
 
-// Example - (`topic = "cafe", name = "create"`)
+// Example - (topic = "cafe", name = "create")
 {
   entityName: 'cafe',
   entityId: '<cafe-id>'
